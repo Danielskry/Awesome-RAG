@@ -55,6 +55,7 @@ RAG addresses a fundamental limitation of LLMs: their static knowledge cutoff an
 
 - [Production RAG patterns and best practices](https://docs.llamaindex.ai/en/stable/optimizing/production_rag/): Production-ready RAG optimization strategies
 - [LangChain Production Guide](https://python.langchain.com/docs/production/): Deploying LangChain applications to production
+- [RAG vs Fine-Tuning: Which Should Your Enterprise Choose in 2026?](https://www.sthambh.com/blog/rag-vs-fine-tuning-enterprise-2026/): 10-dimension comparison covering cost, latency, governance and failure modes, with guidance on when to combine both.
 - [Python Async Best Practices](https://docs.python.org/3/library/asyncio-dev.html): Writing efficient async Python code for AI applications
 
 ## 🏗️ Architecture Patterns
