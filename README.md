@@ -113,7 +113,7 @@ RAG implementations vary in complexity, from simple document retrieval to advanc
 - [Agentset](https://github.com/agentset-ai/agentset): Open-source production-ready RAG platform with built-in agentic reasoning, hybrid search, and multimodal support.
 - [OpenAgent](https://github.com/the-open-agent/openagent): Open-source personal AI assistant platform combining LLMs, RAG knowledge base, and autonomous agent loops with browser-use, shell execution, and MCP tool support.
 - [Local Deep Research](https://github.com/LearningCircuit/local-deep-research): Local-first deep agentic research framework with multi-source retrieval (web, arXiv, PubMed, private documents) and 20+ research strategies.
-- [Knovum](https://github.com/madebyzan/knovum): Open-source local-first desktop AI workspace featuring mutation-aware RAG citation tracking, embedded LanceDB vector search, and JSON Canvas visual synthesis built on Tauri 2 and Vue 3.
+- [Knovum](https://github.com/madebyzan/knovum): Local-first desktop application that retrieves from the material you collect yourself — notes, PDFs, webpages, recordings — and answers with citations to the exact page, paragraph or timestamp; when a source is edited, the citations built on it are marked stale instead of quietly pointing somewhere else.
 
 ## 🐍 Python Ecosystem for RAG
 
