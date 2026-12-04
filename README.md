@@ -361,6 +361,7 @@ Vector databases are critical components of RAG systems, providing efficient sto
 ### Benchmarks
 
 - [Picking a vector database](https://benchmark.vectorview.ai/vectordbs.html)
+- [Best Vector Databases for RAG](https://skills-hub.ai/best/vector-databases-for-rag): Neutral comparison of pgvector versus dedicated vector stores, with cost and scale tradeoffs.
 
 ### Distributed Data Processing and Serving Engines:
 
