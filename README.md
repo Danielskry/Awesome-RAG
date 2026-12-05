@@ -400,6 +400,7 @@ Vector databases are critical components of RAG systems, providing efficient sto
 ### Vector Search Libraries and Tools:
 
 - [FAISS](https://github.com/facebookresearch/faiss): A library for efficient similarity search and clustering of dense vectors, designed to handle large-scale datasets and optimized for fast retrieval of nearest neighbors.
+- [AI Slop Cleaner](https://github.com/yusufmery4-cloud/ai-slop-cleaner-main): Lightweight, 100% self-hosted Python/FastAPI engine to strip repetitive LLM filler ("AI Slop") and cut RAG token costs by up to 59%.
 
 ## 🚀 Production Considerations
 
