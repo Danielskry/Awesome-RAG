@@ -51,6 +51,8 @@ RAG addresses a fundamental limitation of LLMs: their static knowledge cutoff an
 
 - [Search with Jev and Milvus](https://github.com/milvus-io/bootcamp/tree/master/bootcamp/RAG/search_with_jev): Nine runnable Python notebooks combining Gemini embeddings, Milvus retrieval, and Jev judgments for reranking, context filtering, search stopping, routing, cache reuse, curation, guardrails, and evaluation.
 
+- [EvidentPage PDF RAG Examples](https://github.com/rendaia/pdf-rag-extractor-examples): Runnable Python, n8n, and MCP examples for extracting page-cited RAG chunks and structured tables from born-digital public PDFs (uses the hosted pay-per-event EvidentPage PDF Actor on Apify; no OCR).
+
 #### Production & Best Practices
 
 - [Production RAG patterns and best practices](https://docs.llamaindex.ai/en/stable/optimizing/production_rag/): Production-ready RAG optimization strategies
