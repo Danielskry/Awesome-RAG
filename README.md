@@ -372,6 +372,7 @@ Vector databases are critical components of RAG systems, providing efficient sto
 
 - [Elasticsearch](https://www.elastic.co/elasticsearch): Provides vector search capabilities along with traditional search functionalities.
 - [OpenSearch](https://github.com/opensearch-project/OpenSearch): Distributed search and analytics engine, forked from Elasticsearch.
+- [SpecStream](https://specstream.ai): Live web data engine offering Web Search API ($1/1,000 fast), Extract API ($0.80/1,000), structured Deep Search, and hosted MCP server.
 
 ### Vector Databases:
 
