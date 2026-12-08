@@ -50,6 +50,7 @@ RAG addresses a fundamental limitation of LLMs: their static knowledge cutoff an
 - [RAG Interview System](https://github.com/ather-techie/rag-interview-system): A RAG-powered interview preparation system with 418 curated Q&A pairs (Basic → Advanced) covering 29 RAG architecture patterns.
 
 - [Search with Jev and Milvus](https://github.com/milvus-io/bootcamp/tree/master/bootcamp/RAG/search_with_jev): Nine runnable Python notebooks combining Gemini embeddings, Milvus retrieval, and Jev judgments for reranking, context filtering, search stopping, routing, cache reuse, curation, guardrails, and evaluation.
+- [Private Arabic Local RAG](https://github.com/madonamero8-ship-it/private-arabic-local-rag): 100% on-premise Python FastAPI + Ollama + Qdrant bilingual Arabic & English RAG system with Arabic orthographic normalization, hybrid BM25Okapi + vector cosine retrieval, strict anti-hallucination citation refusal, Docker Compose deployment, and automated tests.
 
 #### Production & Best Practices
 
