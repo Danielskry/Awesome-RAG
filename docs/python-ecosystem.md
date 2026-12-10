@@ -34,6 +34,7 @@ Python is a dominant language for building RAG systems, offering a rich ecosyste
 - **[pypandoc](https://github.com/bebraw/pypandoc)**: Python wrapper for Pandoc document converter
 - **[markdown](https://github.com/Python-Markdown/markdown)**: Python implementation of Markdown for processing markdown documents
 - **[markitdown](https://github.com/microsoft/markitdown)**: Python tool from Microsoft for converting files and office documents to Markdown.
+- **[VergeDocs](https://github.com/vergedocs/vergedocs)**: Zero-dependency deterministic Python/Node/MCP parser extracting legacy enterprise formats (.xer, .vsdx, .ods/.odt/.odp, .rtf, IRS FIRE 1099, .eml/.mbox, .xps) into RAG-ready Markdown and section-aware chunks.
 
 #### Vector Databases & Search
 
