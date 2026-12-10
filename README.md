@@ -383,6 +383,7 @@ Vector databases are critical components of RAG systems, providing efficient sto
 ### Relational Database Extensions:
 
 - [Pgvector](https://github.com/pgvector/pgvector): An open-source extension for vector similarity search in PostgreSQL.
+- [Floo](https://getfloo.com/): Managed Postgres with pgvector for vector similarity search, hosted and run on Floo, so RAG applications can store embeddings alongside their app data in one production database managed through an API and MCP server.
 - [psql_bm25s](https://github.com/Intelligent-Internet/psql_bm25s): A PostgreSQL extension for BM25-family lexical retrieval, useful for keyword and hybrid retrieval pipelines.
 
 ### Other Database Systems:
