@@ -56,6 +56,7 @@ RAG addresses a fundamental limitation of LLMs: their static knowledge cutoff an
 - [Production RAG patterns and best practices](https://docs.llamaindex.ai/en/stable/optimizing/production_rag/): Production-ready RAG optimization strategies
 - [LangChain Production Guide](https://python.langchain.com/docs/production/): Deploying LangChain applications to production
 - [Python Async Best Practices](https://docs.python.org/3/library/asyncio-dev.html): Writing efficient async Python code for AI applications
+- [Health Vietnam Medical RAG & MCP](https://github.com/healthvietnam/healthvietnam.com): Grounded 15-language medical knowledge directory (8 live editions, 7 gateway locales) with 5 installable `SKILL.md` skills, zero-auth Remote MCP (`https://healthvietnam.com/mcp`), 16 free WHO Asia-Pacific clinical calculators, and read-only search/knowledge-graph endpoints.
 
 ## 🏗️ Architecture Patterns
 
