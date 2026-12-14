@@ -51,6 +51,8 @@ RAG addresses a fundamental limitation of LLMs: their static knowledge cutoff an
 
 - [Search with Jev and Milvus](https://github.com/milvus-io/bootcamp/tree/master/bootcamp/RAG/search_with_jev): Nine runnable Python notebooks combining Gemini embeddings, Milvus retrieval, and Jev judgments for reranking, context filtering, search stopping, routing, cache reuse, curation, guardrails, and evaluation.
 
+- [Advanced Production Hybrid RAG Engine](https://github.com/ShashankS1011/advanced-hybrid-rag): Open-source hybrid RAG system combining table-aware multi-format ingestion, BM25 and SHA-256 isolated ChromaDB retrieval with query-adaptive weighting, FlashRank reranking, prompt security guardrails, Streamlit UI, and FastAPI SSE streaming.
+
 #### Production & Best Practices
 
 - [Production RAG patterns and best practices](https://docs.llamaindex.ai/en/stable/optimizing/production_rag/): Production-ready RAG optimization strategies
