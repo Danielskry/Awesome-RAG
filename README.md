@@ -400,6 +400,7 @@ Vector databases are critical components of RAG systems, providing efficient sto
 ### Vector Search Libraries and Tools:
 
 - [FAISS](https://github.com/facebookresearch/faiss): A library for efficient similarity search and clustering of dense vectors, designed to handle large-scale datasets and optimized for fast retrieval of nearest neighbors.
+- [Infino](https://github.com/infino-ai/infino): An embedded library for hybrid retrieval (BM25 plus vector) and SQL over Parquet files, with the index stored inside the file on local disk or object storage.
 
 ## 🚀 Production Considerations
 
