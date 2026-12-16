@@ -50,6 +50,7 @@ RAG addresses a fundamental limitation of LLMs: their static knowledge cutoff an
 - [RAG Interview System](https://github.com/ather-techie/rag-interview-system): A RAG-powered interview preparation system with 418 curated Q&A pairs (Basic → Advanced) covering 29 RAG architecture patterns.
 
 - [Search with Jev and Milvus](https://github.com/milvus-io/bootcamp/tree/master/bootcamp/RAG/search_with_jev): Nine runnable Python notebooks combining Gemini embeddings, Milvus retrieval, and Jev judgments for reranking, context filtering, search stopping, routing, cache reuse, curation, guardrails, and evaluation.
+- [SEC EDGAR XBRL, Docs/OpenAPI & Scientific Literature RAG Cookbook](https://github.com/yy3350008-lgtm/apify-b2b-rag-mcp-server/blob/main/TUTORIAL_COOKBOOK.md): Runnable Python, Colab, and Model Context Protocol (MCP) tutorials for chunking SEC 10-K/10-Q filings, `/llms.txt` documentation, YouTube transcripts, and arXiv/PubMed papers with deterministic SHA-256 vector IDs.
 
 #### Production & Best Practices
 
