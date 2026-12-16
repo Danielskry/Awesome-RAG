@@ -22,17 +22,20 @@ You may also [Ask DeepWiki](https://deepwiki.com/Danielskry/Awesome-RAG) over th
 
 ## Content
 
-- [ℹ️ General Information on RAG](#ℹ%EF%B8%8F-general-information-on-rag)
-- [🏗️ Architecture Patterns](#%EF%B8%8F-architecture-patterns)
-- [🎯 Advanced Approaches](#-advanced-approaches)
-- [🧰 Frameworks that Facilitate RAG](#-frameworks-that-facilitate-rag)
-- [🐍 Python Ecosystem for RAG](#-python-ecosystem-for-rag)
-- [🛠️ Techniques](#-techniques)
-- [📊 Metrics & Evaluation](#-metrics--evaluation)
-- [💾 Databases](#-databases)
-- [🔌 Platform-Specific RAG Implementations](#-platform-specific-rag-implementations)
-- [🚀 Production Considerations](#-production-considerations)
-- [💡 Best Practices](#-best-practices)
+- [ℹ️ General Information on RAG](#general-information-on-rag)
+- [🏗️ Architecture Patterns](#architecture-patterns)
+- [🎯 Advanced Approaches](#advanced-approaches)
+- [🧰 Frameworks that Facilitate RAG](#frameworks-that-facilitate-rag)
+- [🐍 Python Ecosystem for RAG](#python-ecosystem-for-rag)
+- [🛠️ Techniques](#techniques)
+  - [Judgment & Decision Models](#judgment-decision-models)
+- [📊 Metrics & Evaluation](#metrics-evaluation)
+- [💾 Databases](#databases)
+- [🚀 Production Considerations](#production-considerations)
+- [🔌 Platform-Specific RAG Implementations](#platform-specific-rag-implementations)
+- [💡 Best Practices](#best-practices)
+
+<a name="general-information-on-rag"></a>
 
 ## ℹ️ General Information on RAG
 
@@ -57,6 +60,8 @@ RAG addresses a fundamental limitation of LLMs: their static knowledge cutoff an
 - [LangChain Production Guide](https://python.langchain.com/docs/production/): Deploying LangChain applications to production
 - [Python Async Best Practices](https://docs.python.org/3/library/asyncio-dev.html): Writing efficient async Python code for AI applications
 
+<a name="architecture-patterns"></a>
+
 ## 🏗️ Architecture Patterns
 
 RAG systems can be architected using various patterns depending on requirements:
@@ -68,6 +73,8 @@ RAG systems can be architected using various patterns depending on requirements:
 - **Self-RAG**: Models that self-reflect on retrieval quality and adjust strategies
 - **Graph RAG**: Leverages knowledge graphs for structured information retrieval
 - **Reasoning-Based RAG**: Uses multi-step LLM reasoning to plan, navigate, and execute retrieval
+
+<a name="advanced-approaches"></a>
 
 ## 🎯 Advanced Approaches
 
@@ -93,6 +100,8 @@ RAG implementations vary in complexity, from simple document retrieval to advanc
 - [InstructRAG](https://github.com/weizhepei/InstructRAG): Enhances RAG systems through instruction-based fine-tuning using self-synthesized rationales to improve retrieval and generation quality.
 - [PageIndex](https://github.com/VectifyAI/PageIndex): A vectorless, reasoning-based RAG framework that builds hierarchical document trees and performs retrieval through LLM-guided tree search rather than embeddings and vector similarity. Eliminates chunking and vector databases while providing explainable, context-aware retrieval for complex professional documents.
 
+<a name="frameworks-that-facilitate-rag"></a>
+
 ## 🧰 Frameworks that Facilitate RAG
 
 - [Haystack](https://github.com/deepset-ai/haystack): LLM orchestration framework to build customizable, production-ready LLM applications.
@@ -114,12 +123,16 @@ RAG implementations vary in complexity, from simple document retrieval to advanc
 - [OpenAgent](https://github.com/the-open-agent/openagent): Open-source personal AI assistant platform combining LLMs, RAG knowledge base, and autonomous agent loops with browser-use, shell execution, and MCP tool support.
 - [Local Deep Research](https://github.com/LearningCircuit/local-deep-research): Local-first deep agentic research framework with multi-source retrieval (web, arXiv, PubMed, private documents) and 20+ research strategies.
 
+<a name="python-ecosystem-for-rag"></a>
+
 ## 🐍 Python Ecosystem for RAG
 
 Python is the most mature ecosystem for RAG today, with extensive support for
 LLMs, embeddings, vector databases, evaluation, and production tooling.
 
 See the full guide: [Python Ecosystem for RAG](docs/python-ecosystem.md)
+
+<a name="techniques"></a>
 
 ## 🛠️ Techniques
 
@@ -245,12 +258,15 @@ Embeddings are the foundation of semantic search in RAG systems. The choice of e
     - Useful for long or ambiguous user queries.
 - **[Re-ranking](https://developer.nvidia.com/blog/enhancing-rag-pipelines-with-re-ranking/)**: Enhances search results in RAG pipelines by reordering initially retrieved documents, prioritizing those most semantically relevant to the query.
 
+<a name="judgment-decision-models"></a>
+
 ### Judgment & Decision Models
 
-Judgment models make bounded semantic decisions over retrieved content, queries, generated responses, or pipeline state. Unlike generative LLMs, they can be used as programmable decision points inside RAG pipelines for reranking, filtering, routing, verification, and evaluation.
+Judgment and decision models make bounded semantic decisions over retrieved content, queries, generated responses, or pipeline state. Dedicated decision models return scores or probabilities for predefined choices instead of generating free-form text. They can be used as programmable decision points inside RAG pipelines for reranking, filtering, routing, verification, and evaluation.
 
 - **[Jev](https://typesafe.ai/)**: TypeSafe AI's System One model for fast, typed decisions. In RAG, it can support reranking, filtering, routing, verification, guardrails, and evaluation.
 - **[AnyJev](https://github.com/nokia-applied-research/AnyJev)**: Turns open LLMs into Jev-style typed decision models, with zero-label bias correction and optional calibration for thresholded decisions.
+- **[Gemini Decision](https://docs.cloud.google.com/gemini/platform/models/gemini/decision)**: Google's multimodal decision model for single-pass yes/no, multiple-choice, and rubric-scored judgments. Supports RAG reranking, relevance filtering, query routing, and groundedness evaluation.
 
 ### Response Quality & Safety
 
@@ -277,6 +293,8 @@ Ensuring high-quality, safe, and reliable responses is critical for production R
   - **Output Monitoring**: Continuously monitor responses for anomalies, unexpected behaviors, or security violations
   - **Rate Limiting**: Implement rate limits and abuse detection to prevent systematic attacks
   - **Sandboxing**: Isolate LLM execution environments to limit potential damage from successful injections
+
+<a name="metrics-evaluation"></a>
 
 ## 📊 Metrics & Evaluation
 
@@ -354,6 +372,8 @@ These tools can assist in evaluating the performance of your RAG system, from tr
 - **[Hugging Face Evaluate](https://github.com/huggingface/evaluate)**: Tool for computing metrics like BLEU and ROUGE to assess text quality.
 - **[Weights & Biases](https://wandb.ai/wandb-japan/rag-hands-on/reports/Step-for-developing-and-evaluating-RAG-application-with-W-B--Vmlldzo1NzU4OTAx)**: Tracks experiments, logs metrics, and visualizes performance.
 
+<a name="databases"></a>
+
 ## 💾 Databases
 
 Vector databases are critical components of RAG systems, providing efficient storage and similarity search capabilities for embeddings. The selection of an appropriate database depends on factors such as scale, latency requirements, deployment model (cloud vs. on-premises), and feature needs (hybrid search, filtering, etc.). The list below features database systems suitable for RAG applications:
@@ -392,7 +412,7 @@ Vector databases are critical components of RAG systems, providing efficient sto
 - [Lantern](https://lantern.dev/): A privacy-aware personal search engine.
 - [LlamaIndex](https://docs.llamaindex.ai/en/stable/module_guides/storing/vector_stores/): Employs a straightforward in-memory vector store for rapid experimentation.
 - [Neo4j](https://neo4j.com/docs/cypher-manual/current/indexes/semantic-indexes/vector-indexes/): Graph database management system.
-- [Qdrant](https://github.com/neo4j/neo4j): An open-source vector database designed for similarity search.
+- [Qdrant](https://github.com/qdrant/qdrant): An open-source vector database designed for similarity search.
 - [Redis Stack](https://redis.io/docs/latest/develop/interact/search-and-query/): An in-memory data structure store used as a database, cache, and message broker.
 - [SurrealDB](https://github.com/surrealdb/surrealdb): A scalable multi-model database optimized for time-series data.
 - [Weaviate](https://github.com/weaviate/weaviate): A open-source cloud-native vector search engine.
@@ -400,6 +420,8 @@ Vector databases are critical components of RAG systems, providing efficient sto
 ### Vector Search Libraries and Tools:
 
 - [FAISS](https://github.com/facebookresearch/faiss): A library for efficient similarity search and clustering of dense vectors, designed to handle large-scale datasets and optimized for fast retrieval of nearest neighbors.
+
+<a name="production-considerations"></a>
 
 ## 🚀 Production Considerations
 
@@ -440,11 +462,15 @@ Building production-grade RAG systems requires addressing several critical aspec
 - **Model Selection**: Balance cost and performance when choosing embedding and LLM models
 - **Resource Right-sizing**: Optimize infrastructure based on actual usage patterns
 
+<a name="platform-specific-rag-implementations"></a>
+
 ## 🔌 Platform-Specific RAG Implementations
 
 For detailed implementation guides for specific platforms, see the documentation:
 
 - [Supabase Integration Guide](docs/supabase-integration.md): Building RAG systems with Supabase, pgvector, and Edge Functions
+
+<a name="best-practices"></a>
 
 ## 💡 Best Practices
 
