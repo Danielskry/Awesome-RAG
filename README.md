@@ -420,6 +420,7 @@ Vector databases are critical components of RAG systems, providing efficient sto
 ### Vector Search Libraries and Tools:
 
 - [FAISS](https://github.com/facebookresearch/faiss): A library for efficient similarity search and clustering of dense vectors, designed to handle large-scale datasets and optimized for fast retrieval of nearest neighbors.
+- [duckdb-vectors](https://github.com/bernard357/duckdb-vectors): A frugal, embeddable semantic-search building block for agents, with hybrid vector and exact-token search over a local DuckDB file and no external vector database. [PyPI](https://pypi.org/project/duckdb-vectors/)
 
 <a name="production-considerations"></a>
 
