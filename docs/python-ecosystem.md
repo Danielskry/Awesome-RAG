@@ -44,6 +44,7 @@ Python is a dominant language for building RAG systems, offering a rich ecosyste
 - **[Milvus Python SDK](https://github.com/milvus-io/pymilvus)**: Python SDK for Milvus vector database
 - **[Pinecone Python Client](https://github.com/pinecone-io/pinecone-python-client)**: Python client for Pinecone vector database
 - **[pgvector Python](https://github.com/pgvector/pgvector-python)**: Python support for pgvector PostgreSQL extension
+- **[os-hybrid-kit](https://github.com/kabishou11/os-hybrid-kit)**: Portable OpenSearch hybrid search — BM25 + kNN fused with RRF or weighted normalization, with optional LangChain / LlamaIndex retrievers and a Dify adapter
 
 #### Async & Performance
 
