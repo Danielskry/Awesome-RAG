@@ -275,6 +275,7 @@ Ensuring high-quality, safe, and reliable responses is critical for production R
 - **Hallucination Mitigation**
   - **[Detection Techniques](https://machinelearningmastery.com/rag-hallucination-detection-techniques/)**: Implement methods to identify when models generate unsupported information
   - **Grounding Verification**: Cross-reference generated claims with retrieved context
+  - **[GroundCheckHealth](https://github.com/sumitgundawar/GroundCheck)**: Open-source verifier that checks each claim, dose and patient detail in a medical answer against approved sources and refuses with a reason.
   - **Confidence Scoring**: Assign confidence scores to generated responses based on source quality
   - **Source Attribution**: Require citations for all factual claims
   - **Retrieval Quality**: Improve retrieval precision to reduce hallucination risk
