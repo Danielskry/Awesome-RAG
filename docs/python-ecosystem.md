@@ -34,6 +34,7 @@ Python is a dominant language for building RAG systems, offering a rich ecosyste
 - **[pypandoc](https://github.com/bebraw/pypandoc)**: Python wrapper for Pandoc document converter
 - **[markdown](https://github.com/Python-Markdown/markdown)**: Python implementation of Markdown for processing markdown documents
 - **[markitdown](https://github.com/microsoft/markitdown)**: Python tool from Microsoft for converting files and office documents to Markdown.
+- **[apify-pdf-to-markdown](https://github.com/Agent90ia/apify-pdf-to-markdown)**: Open-source (Apache-2.0) Apify Actor that turns PDF URLs into per-page text, Markdown and page-cited chunks (`pageStart`/`pageEnd`) ready for LangChain/LlamaIndex ingestion; includes a LangChain example
 
 #### Vector Databases & Search
 
