@@ -371,6 +371,7 @@ These tools can assist in evaluating the performance of your RAG system, from tr
 - **[LangSmith](https://docs.smith.langchain.com/)**: A platform for building production-grade LLM applications, allows you to closely monitor and evaluate your application.
 - **[Hugging Face Evaluate](https://github.com/huggingface/evaluate)**: Tool for computing metrics like BLEU and ROUGE to assess text quality.
 - **[Weights & Biases](https://wandb.ai/wandb-japan/rag-hands-on/reports/Step-for-developing-and-evaluating-RAG-application-with-W-B--Vmlldzo1NzU4OTAx)**: Tracks experiments, logs metrics, and visualizes performance.
+- **[CrawlBench](https://github.com/eejhongxin/crawlbench)**: Open-source benchmark and hidden-cost calculator ([crawlbench.dev](https://crawlbench.dev)) for evaluating web-to-Markdown extractors (Firecrawl, Scrapfly, ScrapingBee, Apify, Jina Reader, Tavily Extract, and Crawl4AI) on cleanliness, table/code structure fidelity, token overhead, and JS/stealth billing multipliers.
 
 <a name="databases"></a>
 
