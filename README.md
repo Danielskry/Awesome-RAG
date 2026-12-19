@@ -43,6 +43,10 @@ RAG addresses a fundamental limitation of LLMs: their static knowledge cutoff an
 
 ### Implementation Resources
 
+#### Interactive Exercises
+
+- [RAG Top-K Lab](https://learn.nexorazentrix.com/pages/rag-architecture#lab) – Compare two, three and five retrieved passages for a warranty question to see when a critical exclusion is missed and when extra context adds noise.
+
 #### Python Tutorials & Examples
 
 - Complete basic [RAG implementation in Python](https://github.com/Danielskry/LangChain-Chroma-RAG-demo-2024): Full-stack RAG example with LangChain and Chroma
