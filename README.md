@@ -139,6 +139,7 @@ See the full guide: [Python Ecosystem for RAG](docs/python-ecosystem.md)
 ### Data cleaning
 
 - [Data cleaning techniques](https://medium.com/intel-tech/four-data-cleaning-techniques-to-improve-large-language-model-llm-performance-77bee9003625): Pre-processing steps to refine input data and improve model performance.
+- [MDBench — Web-to-Markdown & Hidden Token Tax Benchmark](https://github.com/rz-apiflow-studio/mdbench): Open-source 504-scrape benchmark comparing 9 Web-to-Markdown APIs & DIY extractors (Firecrawl, Jina, ScrapingBee, Tavily, Apify, ZenRows, Readability) on exact `o200k_base` token bloat, GFM table/code fidelity, and total LLM pipeline cost ([live dashboard](https://mdbench.continuumspec.com)).
 
 ### Prompting
 
