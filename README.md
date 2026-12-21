@@ -206,6 +206,7 @@ Chunking strategy is one of the most critical decisions in RAG system design, di
 - **Size Optimization**: Balance chunk size (larger = more context, smaller = better precision)
 - **Metadata Preservation**: Retain document structure, headers, and formatting in chunk metadata
 - **Multi-Granularity**: Consider hierarchical approaches (small chunks for retrieval, larger for context)
+- **[Chunk boundary exercise](https://deepakdevlabs18.github.io/retrieval-lab/)**: Compare two overlap settings and check whether a complete evidence phrase reaches the top-ranked BM25 passages.
 
 ### Embeddings
 
