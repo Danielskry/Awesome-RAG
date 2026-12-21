@@ -139,7 +139,8 @@ See the full guide: [Python Ecosystem for RAG](docs/python-ecosystem.md)
 ### Data cleaning
 
 - [Data cleaning techniques](https://medium.com/intel-tech/four-data-cleaning-techniques-to-improve-large-language-model-llm-performance-77bee9003625): Pre-processing steps to refine input data and improve model performance.
-
+- [CleanRead API](https://rapidapi.com/moxweb3/api/cleanread-web-to-markdown-rag-chunker2): Lightweight Web-to-Markdown and RAG chunking API that strips ads, pop-ups, and HTML boilerplate from URLs into clean LLM-ready text.
+  
 ### Prompting
 
 - **Strategies**
