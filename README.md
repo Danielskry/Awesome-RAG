@@ -59,6 +59,7 @@ RAG addresses a fundamental limitation of LLMs: their static knowledge cutoff an
 - [Production RAG patterns and best practices](https://docs.llamaindex.ai/en/stable/optimizing/production_rag/): Production-ready RAG optimization strategies
 - [LangChain Production Guide](https://python.langchain.com/docs/production/): Deploying LangChain applications to production
 - [Python Async Best Practices](https://docs.python.org/3/library/asyncio-dev.html): Writing efficient async Python code for AI applications
+- [How to Evaluate RAG and AI Agents](https://www.systemdesign.academy/how-to-evaluate-rag-and-ai-agents): Plain-English guide to scoring retrieval (recall@k) and answers (faithfulness, answer relevance) separately, running a no-retrieval baseline, checking an agent's tool calls and path, and testing an LLM judge against human labels before trusting it
 
 <a name="architecture-patterns"></a>
 
