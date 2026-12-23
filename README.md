@@ -59,6 +59,7 @@ RAG addresses a fundamental limitation of LLMs: their static knowledge cutoff an
 - [Production RAG patterns and best practices](https://docs.llamaindex.ai/en/stable/optimizing/production_rag/): Production-ready RAG optimization strategies
 - [LangChain Production Guide](https://python.langchain.com/docs/production/): Deploying LangChain applications to production
 - [Python Async Best Practices](https://docs.python.org/3/library/asyncio-dev.html): Writing efficient async Python code for AI applications
+- [Skills vs. MCP vs. RAG vs. Memory Visual Map](https://github.com/Surenkh/visual-ai-product-notes#4-skills-vs-mcp-vs-rag-vs-memory): CC BY 4.0 diagram comparing when to route context through RAG, MCP, Skills, or Memory.
 
 <a name="architecture-patterns"></a>
 
