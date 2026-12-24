@@ -139,6 +139,7 @@ See the full guide: [Python Ecosystem for RAG](docs/python-ecosystem.md)
 ### Data cleaning
 
 - [Data cleaning techniques](https://medium.com/intel-tech/four-data-cleaning-techniques-to-improve-large-language-model-llm-performance-77bee9003625): Pre-processing steps to refine input data and improve model performance.
+- [Sophon MCP (PDF Redaction & Metadata Leak Audit)](https://github.com/Sophon-LLC/sophon-mcp): MIT-licensed, read-only, zero-dependency Node.js MCP server and CLI for auditing PDFs offline before RAG ingestion to detect text left underneath visual black-box redactions and residual document metadata.
 
 ### Prompting
 
