@@ -392,6 +392,7 @@ Vector databases are critical components of RAG systems, providing efficient sto
 
 - [Elasticsearch](https://www.elastic.co/elasticsearch): Provides vector search capabilities along with traditional search functionalities.
 - [OpenSearch](https://github.com/opensearch-project/OpenSearch): Distributed search and analytics engine, forked from Elasticsearch.
+- [Fess](https://github.com/codelibs/fess): Self-hosted enterprise search server on OpenSearch with built-in crawlers. Vector search and RAG chat are available as experimental features.
 
 ### Vector Databases:
 
