@@ -278,6 +278,7 @@ Ensuring high-quality, safe, and reliable responses is critical for production R
   - **Confidence Scoring**: Assign confidence scores to generated responses based on source quality
   - **Source Attribution**: Require citations for all factual claims
   - **Retrieval Quality**: Improve retrieval precision to reduce hallucination risk
+  - **[Citation Integrity Benchmark 2026](https://github.com/lewis-hue/citation-integrity-benchmark-2026)**: Open-source MIT JSONL benchmark and zero-dependency Python evaluator for testing RAG and LLM outputs against fabricated DOIs and author/year metadata drift via Crossref and OpenAlex, plus local prose-integrity checks
 
 - **Guardrails & Safety**
   - **[Implementation Guide](https://developer.ibm.com/tutorials/awb-how-to-implement-llm-guardrails-for-rag-applications/)**: Comprehensive approach to implementing safety mechanisms
