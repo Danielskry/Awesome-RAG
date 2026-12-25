@@ -440,6 +440,7 @@ Building production-grade RAG systems requires addressing several critical aspec
 - **Health Checks**: Monitor embedding service availability, vector database connectivity, and LLM API status
 - **Error Handling**: Implement retry logic, circuit breakers, and graceful degradation strategies
 - **A/B Testing**: Compare different retrieval strategies, chunking methods, and prompt templates
+- **Retrieval Regression Checks**: Keep a reviewed baseline of question → expected source and compare the same questions after every index, embedding or chunking change, failing CI on each question that lost its source rather than on the average score, e.g. [Memora Checks](https://github.com/danielfullsite/memora-checks) (local, Python and Node.js, zero dependencies)
 
 ### Data Management
 
