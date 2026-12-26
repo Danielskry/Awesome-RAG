@@ -56,6 +56,7 @@ RAG addresses a fundamental limitation of LLMs: their static knowledge cutoff an
 
 #### Production & Best Practices
 
+- [What Is Ragas? RAG Evaluation Explained](https://aitestingguide.com/what-is-ragas/): Ragas 0.4 metrics with code, a GitHub Actions quality-gate example, and a December 2026 run of Faithfulness and Answer Relevancy with a free local judge
 - [Production RAG patterns and best practices](https://docs.llamaindex.ai/en/stable/optimizing/production_rag/): Production-ready RAG optimization strategies
 - [LangChain Production Guide](https://python.langchain.com/docs/production/): Deploying LangChain applications to production
 - [Python Async Best Practices](https://docs.python.org/3/library/asyncio-dev.html): Writing efficient async Python code for AI applications
