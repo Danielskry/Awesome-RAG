@@ -103,6 +103,7 @@ Python is a dominant language for building RAG systems, offering a rich ecosyste
 - **[pytest-asyncio](https://github.com/pytest-dev/pytest-asyncio)**: Pytest plugin for testing async code
 - **[RAGAS](https://github.com/explodinggradients/ragas)**: Evaluation framework for RAG pipelines
 - **[TruLens](https://github.com/truera/trulens)**: LLM evaluation and observability library
+- **[chunkdiff](https://github.com/Smartkamel/chunkdiff)**: Zero dependency RAG chunking and retrieval debugger with CLI evaluation, CI regression gates, and a local web UI
 
 ### Best Practices for RAG
 
