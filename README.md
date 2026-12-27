@@ -122,6 +122,7 @@ RAG implementations vary in complexity, from simple document retrieval to advanc
 - [Agentset](https://github.com/agentset-ai/agentset): Open-source production-ready RAG platform with built-in agentic reasoning, hybrid search, and multimodal support.
 - [OpenAgent](https://github.com/the-open-agent/openagent): Open-source personal AI assistant platform combining LLMs, RAG knowledge base, and autonomous agent loops with browser-use, shell execution, and MCP tool support.
 - [Local Deep Research](https://github.com/LearningCircuit/local-deep-research): Local-first deep agentic research framework with multi-source retrieval (web, arXiv, PubMed, private documents) and 20+ research strategies.
+- [TranscriptFeed](https://transcriptfeed.com): YouTube transcript, metadata, and discovery API with a 9-tool read-only MCP server (`https://transcriptfeed.com/mcp`, `io.github.transcriptfeed/transcriptfeed-mcp`) returning noise-stripped JSON, Markdown, SRT, plain text, or chapter-aware RAG chunks ([RAG ingestion guide](https://transcriptfeed.com/guides/youtube-transcripts-for-rag)).
 
 <a name="python-ecosystem-for-rag"></a>
 
