@@ -139,6 +139,7 @@ See the full guide: [Python Ecosystem for RAG](docs/python-ecosystem.md)
 ### Data cleaning
 
 - [Data cleaning techniques](https://medium.com/intel-tech/four-data-cleaning-techniques-to-improve-large-language-model-llm-performance-77bee9003625): Pre-processing steps to refine input data and improve model performance.
+- [URL to Markdown for RAG & AI Agents](https://pagefacet.dev/guides/url-to-markdown-for-rag-agents): Production web ingestion guide covering reader vs browser rendering, `contentSha256` deduplication, site reachability verdicts, and per-request budget caps.
 
 ### Prompting
 
