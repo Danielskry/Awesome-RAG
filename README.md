@@ -370,6 +370,7 @@ These tools can assist in evaluating the performance of your RAG system, from tr
 - **[WFGY Problem Map](https://github.com/onestardao/WFGY/tree/main/ProblemMap)**: 16-mode checklist for diagnosing RAG and LLM failures.
 - **[LangSmith](https://docs.smith.langchain.com/)**: A platform for building production-grade LLM applications, allows you to closely monitor and evaluate your application.
 - **[Hugging Face Evaluate](https://github.com/huggingface/evaluate)**: Tool for computing metrics like BLEU and ROUGE to assess text quality.
+- **[AICC Bench](https://huggingface.co/datasets/sungguk/aicc-bench/tree/main/scripts)**: Scores search decisions against evidence already retrieved and checks how much of a correct spoken answer reaches the caller by each deadline.
 - **[Weights & Biases](https://wandb.ai/wandb-japan/rag-hands-on/reports/Step-for-developing-and-evaluating-RAG-application-with-W-B--Vmlldzo1NzU4OTAx)**: Tracks experiments, logs metrics, and visualizes performance.
 
 <a name="databases"></a>
