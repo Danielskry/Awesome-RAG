@@ -399,6 +399,7 @@ Vector databases are critical components of RAG systems, providing efficient sto
 - [Milvus](https://github.com/milvus-io/milvus): An open-source vector database for AI-powered applications.
 - [Pinecone](https://www.pinecone.io/): A serverless vector database, optimized for machine learning workflows.
 - [Oracle AI Vector Search](https://www.oracle.com/database/ai-vector-search/#retrieval-augmented-generation): Integrates vector search capabilities within Oracle Database for semantic querying based on vector embeddings.
+- [aildb](https://github.com/nighttware/aildb): A private vector database for your own files: point it at a folder and search by meaning.
 
 ### Relational Database Extensions:
 
