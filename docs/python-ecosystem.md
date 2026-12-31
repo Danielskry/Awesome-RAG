@@ -31,6 +31,7 @@ Python is a dominant language for building RAG systems, offering a rich ecosyste
 - **[python-docx](https://github.com/python-openxml/python-docx)**: Library for reading and writing Microsoft Word documents
 - **[BeautifulSoup4](https://www.crummy.com/software/BeautifulSoup/)**: HTML/XML parsing for web content extraction
 - **[Unstructured](https://github.com/Unstructured-IO/unstructured)**: Open-source library for extracting structured data from documents (PDFs, Word, HTML, etc.)
+- **[DafTipul PDF to Markdown RAG Extractor](https://apify.com/daftipul_studio/pdf-to-markdown-rag-extractor)**: Paid hosted service that converts PDFs with a text layer into Markdown and RAG chunks with page numbers and headings
 - **[pypandoc](https://github.com/bebraw/pypandoc)**: Python wrapper for Pandoc document converter
 - **[markdown](https://github.com/Python-Markdown/markdown)**: Python implementation of Markdown for processing markdown documents
 - **[markitdown](https://github.com/microsoft/markitdown)**: Python tool from Microsoft for converting files and office documents to Markdown.
