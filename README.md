@@ -451,6 +451,7 @@ Building production-grade RAG systems requires addressing several critical aspec
 ### Security & Compliance
 
 - **Access Control**: Implement authentication, authorization, and audit logging
+  - **[wardowl](https://github.com/muzakkirhussain011/wardowl)**: Python library for permission-aware retrieval that returns only the chunks the asking user may read (OpenFGA, SpiceDB, OPA, Cerbos, Cedar or access lists) and fails closed when the permission check errors
 - **Data Privacy**: Encrypt data at rest and in transit, support data residency requirements
 - **Content Filtering**: Apply content moderation, PII detection, and compliance checks
 - **Rate Limiting**: Protect against abuse and ensure fair resource allocation
