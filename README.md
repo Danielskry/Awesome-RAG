@@ -412,6 +412,7 @@ Vector databases are critical components of RAG systems, providing efficient sto
 - [Lantern](https://lantern.dev/): A privacy-aware personal search engine.
 - [LlamaIndex](https://docs.llamaindex.ai/en/stable/module_guides/storing/vector_stores/): Employs a straightforward in-memory vector store for rapid experimentation.
 - [Neo4j](https://neo4j.com/docs/cypher-manual/current/indexes/semantic-indexes/vector-indexes/): Graph database management system.
+- [OriginChainDB](https://originchaindb.com/solutions/rag): A managed multi-model database unifying SQL, HNSW vector search, BM25 full-text search, and OpenCypher property graphs for hybrid RAG and GraphRAG.
 - [Qdrant](https://github.com/qdrant/qdrant): An open-source vector database designed for similarity search.
 - [Redis Stack](https://redis.io/docs/latest/develop/interact/search-and-query/): An in-memory data structure store used as a database, cache, and message broker.
 - [SurrealDB](https://github.com/surrealdb/surrealdb): A scalable multi-model database optimized for time-series data.
