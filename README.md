@@ -122,6 +122,7 @@ RAG implementations vary in complexity, from simple document retrieval to advanc
 - [Agentset](https://github.com/agentset-ai/agentset): Open-source production-ready RAG platform with built-in agentic reasoning, hybrid search, and multimodal support.
 - [OpenAgent](https://github.com/the-open-agent/openagent): Open-source personal AI assistant platform combining LLMs, RAG knowledge base, and autonomous agent loops with browser-use, shell execution, and MCP tool support.
 - [Local Deep Research](https://github.com/LearningCircuit/local-deep-research): Local-first deep agentic research framework with multi-source retrieval (web, arXiv, PubMed, private documents) and 20+ research strategies.
+- [Document to Markdown](https://apify.com/northboundpress/document-to-markdown): Hosted Apify Actor that converts PDF, DOCX, XLSX and PPTX files into clean Markdown and plain text for RAG and LLM ingestion, with OCR for scanned PDF pages.
 
 <a name="python-ecosystem-for-rag"></a>
 
