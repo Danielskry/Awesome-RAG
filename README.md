@@ -420,6 +420,7 @@ Vector databases are critical components of RAG systems, providing efficient sto
 ### Vector Search Libraries and Tools:
 
 - [FAISS](https://github.com/facebookresearch/faiss): A library for efficient similarity search and clustering of dense vectors, designed to handle large-scale datasets and optimized for fast retrieval of nearest neighbors.
+- [ZENITH](https://github.com/shramanb113/ZENITH): An embeddable search library (Node, Python, Go and MCP) that combines keyword, typo-tolerant, phonetic and vector search, and returns passages with file and line citations. The index is kept in local files, so no search server is required.
 
 <a name="production-considerations"></a>
 
